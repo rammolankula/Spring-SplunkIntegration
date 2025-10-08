@@ -1,0 +1,87 @@
+Ramu Molankula2025-09-22T21:42:46.347+02:00  INFO 7788 --- [SplunkIntegration] [main] r.l.SplunkIntegrationApplicationTests    : Starting SplunkIntegrationApplicationTests using Java 17.0.12 with PID 7788 (started by molan in D:\Learn\SplunkIntegration)
+2025-09-22T21:42:46.363+02:00 DEBUG 7788 --- [SplunkIntegration] [main] r.l.SplunkIntegrationApplicationTests    : Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-09-22T21:42:46.365+02:00  INFO 7788 --- [SplunkIntegration] [main] r.l.SplunkIntegrationApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2025-09-22T21:42:46.404+02:00 DEBUG 7788 --- [SplunkIntegration] [main] o.s.w.c.s.GenericWebApplicationContext   : Refreshing org.springframework.web.context.support.GenericWebApplicationContext@57a48985
+2025-09-22T21:42:46.417+02:00  INFO 15920 --- [SplunkIntegration] [restartedMain] r.l.SplunkIntegrationApplication         : Starting SplunkIntegrationApplication using Java 17.0.12 with PID 15920 (D:\Learn\SplunkIntegration\target\classes started by molan in D:\Learn\SplunkIntegration)
+2025-09-22T21:42:46.419+02:00 DEBUG 15920 --- [SplunkIntegration] [restartedMain] r.l.SplunkIntegrationApplication         : Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-09-22T21:42:46.419+02:00  INFO 15920 --- [SplunkIntegration] [restartedMain] r.l.SplunkIntegrationApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-09-22T21:42:46.615+02:00  INFO 15920 --- [SplunkIntegration] [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port 9098 (http)
+2025-09-22T21:42:46.616+02:00  INFO 15920 --- [SplunkIntegration] [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2025-09-22T21:42:46.617+02:00  INFO 15920 --- [SplunkIntegration] [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2025-09-22T21:42:46.629+02:00  INFO 15920 --- [SplunkIntegration] [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2025-09-22T21:42:46.629+02:00  INFO 15920 --- [SplunkIntegration] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 208 ms
+2025-09-22T21:42:46.664+02:00 DEBUG 15920 --- [SplunkIntegration] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 5 mappings in 'requestMappingHandlerMapping'
+2025-09-22T21:42:46.683+02:00 DEBUG 15920 --- [SplunkIntegration] [restartedMain] o.s.w.s.h.SimpleUrlHandlerMapping        : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-09-22T21:42:46.686+02:00 DEBUG 15920 --- [SplunkIntegration] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-09-22T21:42:46.690+02:00 DEBUG 15920 --- [SplunkIntegration] [restartedMain] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-09-22T21:42:46.711+02:00  INFO 15920 --- [SplunkIntegration] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-09-22T21:42:46.717+02:00  INFO 15920 --- [SplunkIntegration] [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port 9098 (http) with context path '/'
+2025-09-22T21:42:46.720+02:00  INFO 15920 --- [SplunkIntegration] [restartedMain] r.l.SplunkIntegrationApplication         : Started SplunkIntegrationApplication in 0.363 seconds (process running for 327.504)
+2025-09-22T21:42:46.721+02:00  INFO 15920 --- [SplunkIntegration] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-09-22T21:42:47.224+02:00 DEBUG 7788 --- [SplunkIntegration] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 5 mappings in 'requestMappingHandlerMapping'
+2025-09-22T21:42:47.307+02:00 DEBUG 7788 --- [SplunkIntegration] [main] o.s.w.s.h.SimpleUrlHandlerMapping        : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-09-22T21:42:47.326+02:00 DEBUG 7788 --- [SplunkIntegration] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-09-22T21:42:47.362+02:00 DEBUG 7788 --- [SplunkIntegration] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-09-22T21:42:47.438+02:00  INFO 7788 --- [SplunkIntegration] [main] r.l.SplunkIntegrationApplicationTests    : Started SplunkIntegrationApplicationTests in 1.394 seconds (process running for 2.412)
+2025-09-22T21:42:48.054+02:00 DEBUG 7788 --- [SplunkIntegration] [SpringApplicationShutdownHook] o.s.w.c.s.GenericWebApplicationContext   : Closing org.springframework.web.context.support.GenericWebApplicationContext@57a48985, started on Mon Sep 22 21:42:46 CEST 2025
+2025-09-22T22:19:53.386+02:00  INFO 15920 --- [SplunkIntegration] [SpringApplicationShutdownHook] o.s.b.w.e.t.GracefulShutdown             : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-22T22:19:53.494+02:00  INFO 15920 --- [SplunkIntegration] [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown             : Graceful shutdown complete
+2025-09-23T14:17:58.961+02:00  INFO 28596 --- [SplunkIntegration] [restartedMain] r.l.SplunkIntegrationApplication         : Starting SplunkIntegrationApplication using Java 17.0.12 with PID 28596 (D:\Learn\SplunkIntegration\target\classes started by molan in D:\Learn\SplunkIntegration)
+2025-09-23T14:17:58.975+02:00 DEBUG 28596 --- [SplunkIntegration] [restartedMain] r.l.SplunkIntegrationApplication         : Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-09-23T14:17:58.978+02:00  INFO 28596 --- [SplunkIntegration] [restartedMain] r.l.SplunkIntegrationApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-09-23T14:17:59.074+02:00  INFO 28596 --- [SplunkIntegration] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-23T14:17:59.075+02:00  INFO 28596 --- [SplunkIntegration] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-23T14:18:01.440+02:00  INFO 28596 --- [SplunkIntegration] [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port 9098 (http)
+2025-09-23T14:18:01.471+02:00  INFO 28596 --- [SplunkIntegration] [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2025-09-23T14:18:01.472+02:00  INFO 28596 --- [SplunkIntegration] [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2025-09-23T14:18:01.563+02:00  INFO 28596 --- [SplunkIntegration] [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2025-09-23T14:18:01.564+02:00  INFO 28596 --- [SplunkIntegration] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2487 ms
+2025-09-23T14:18:02.033+02:00 DEBUG 28596 --- [SplunkIntegration] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 5 mappings in 'requestMappingHandlerMapping'
+2025-09-23T14:18:02.191+02:00 DEBUG 28596 --- [SplunkIntegration] [restartedMain] o.s.w.s.h.SimpleUrlHandlerMapping        : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-09-23T14:18:02.246+02:00 DEBUG 28596 --- [SplunkIntegration] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-09-23T14:18:02.368+02:00 DEBUG 28596 --- [SplunkIntegration] [restartedMain] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-09-23T14:18:02.604+02:00  INFO 28596 --- [SplunkIntegration] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-09-23T14:18:02.674+02:00  INFO 28596 --- [SplunkIntegration] [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port 9098 (http) with context path '/'
+2025-09-23T14:18:02.702+02:00  INFO 28596 --- [SplunkIntegration] [restartedMain] r.l.SplunkIntegrationApplication         : Started SplunkIntegrationApplication in 4.347 seconds (process running for 9.568)
+2025-09-23T14:18:32.503+02:00  INFO 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-23T14:18:32.504+02:00  INFO 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2025-09-23T14:18:32.504+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] o.s.w.s.DispatcherServlet                : Detected StandardServletMultipartResolver
+2025-09-23T14:18:32.504+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] o.s.w.s.DispatcherServlet                : Detected AcceptHeaderLocaleResolver
+2025-09-23T14:18:32.504+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] o.s.w.s.DispatcherServlet                : Detected FixedThemeResolver
+2025-09-23T14:18:32.504+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] o.s.w.s.DispatcherServlet                : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@2a6f15cf
+2025-09-23T14:18:32.505+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] o.s.w.s.DispatcherServlet                : Detected org.springframework.web.servlet.support.SessionFlashMapManager@256e602d
+2025-09-23T14:18:32.505+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] o.s.w.s.DispatcherServlet                : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-09-23T14:18:32.505+02:00  INFO 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] o.s.w.s.DispatcherServlet                : Completed initialization in 1 ms
+2025-09-23T14:18:32.510+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] o.s.w.s.DispatcherServlet                : POST "/card/addcard", parameters={}
+2025-09-23T14:18:32.522+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to ram.learn.controller.CardImpController#createCard(Card)
+2025-09-23T14:18:32.585+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [Card [cid=46, cardName=DEBIT, cardNumber=1234567898765432, cvv=453, cardHolderName=Ramu Molankula, c (truncated)...]
+2025-09-23T14:18:32.592+02:00  INFO 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] r.l.c.CardImpController                  : Add Card API Called:::::::46
+2025-09-23T14:18:32.593+02:00  INFO 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] r.l.c.CardImpController                  : Card added:::46
+2025-09-23T14:18:32.604+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-23T14:18:32.605+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Writing [Card [cid=46, cardName=DEBIT, cardNumber=a0dc813b-913c-4b1e-b534-4c4086b42ea8, cvv=453, cardHolderNa (truncated)...]
+2025-09-23T14:18:32.615+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-2] o.s.w.s.DispatcherServlet                : Completed 200 OK
+2025-09-23T14:19:48.685+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-5] o.s.w.s.DispatcherServlet                : POST "/card/addcard", parameters={}
+2025-09-23T14:19:48.686+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to ram.learn.controller.CardImpController#createCard(Card)
+2025-09-23T14:19:48.689+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [Card [cid=46, cardName=DEBIT, cardNumber=1234567898765432, cvv=453, cardHolderName=Ramu Molankula, c (truncated)...]
+2025-09-23T14:19:48.691+02:00  INFO 28596 --- [SplunkIntegration] [http-nio-9098-exec-5] r.l.c.CardImpController                  : Add Card API Called:::::::46
+2025-09-23T14:19:48.693+02:00  INFO 28596 --- [SplunkIntegration] [http-nio-9098-exec-5] r.l.c.CardImpController                  : Card added:::46
+2025-09-23T14:19:48.696+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-23T14:19:48.699+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Writing [Card [cid=46, cardName=DEBIT, cardNumber=5e947601-3ffa-4041-af3e-e77e8ac2a730, cvv=453, cardHolderNa (truncated)...]
+2025-09-23T14:19:48.701+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-5] o.s.w.s.DispatcherServlet                : Completed 200 OK
+2025-09-23T14:19:49.567+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-7] o.s.w.s.DispatcherServlet                : POST "/card/addcard", parameters={}
+2025-09-23T14:19:49.571+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to ram.learn.controller.CardImpController#createCard(Card)
+2025-09-23T14:19:49.577+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-7] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [Card [cid=46, cardName=DEBIT, cardNumber=1234567898765432, cvv=453, cardHolderName=Ramu Molankula, c (truncated)...]
+2025-09-23T14:19:49.578+02:00  INFO 28596 --- [SplunkIntegration] [http-nio-9098-exec-7] r.l.c.CardImpController                  : Add Card API Called:::::::46
+2025-09-23T14:19:49.581+02:00  INFO 28596 --- [SplunkIntegration] [http-nio-9098-exec-7] r.l.c.CardImpController                  : Card added:::46
+2025-09-23T14:19:49.582+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-7] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-23T14:19:49.584+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-7] m.m.a.RequestResponseBodyMethodProcessor : Writing [Card [cid=46, cardName=DEBIT, cardNumber=a358ee26-1611-44a3-b991-302a422330d1, cvv=453, cardHolderNa (truncated)...]
+2025-09-23T14:19:49.586+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-7] o.s.w.s.DispatcherServlet                : Completed 200 OK
+2025-09-23T14:19:52.712+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-6] o.s.w.s.DispatcherServlet                : GET "/card/All", parameters={}
+2025-09-23T14:19:52.713+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to ram.learn.controller.CardImpController#getCards()
+2025-09-23T14:19:52.714+02:00  INFO 28596 --- [SplunkIntegration] [http-nio-9098-exec-6] r.l.c.CardImpController                  : Get All Cards Details API called:::
+2025-09-23T14:19:52.714+02:00  INFO 28596 --- [SplunkIntegration] [http-nio-9098-exec-6] r.l.c.CardImpController                  : Get All Cards:::[Card [cid=46, cardName=DEBIT, cardNumber=a0dc813b-913c-4b1e-b534-4c4086b42ea8, cvv=453, cardHolderName=Ramu Molankula, cardType=null], Card [cid=46, cardName=DEBIT, cardNumber=5e947601-3ffa-4041-af3e-e77e8ac2a730, cvv=453, cardHolderName=Ramu Molankula, cardType=null], Card [cid=46, cardName=DEBIT, cardNumber=a358ee26-1611-44a3-b991-302a422330d1, cvv=453, cardHolderName=Ramu Molankula, cardType=null]]
+2025-09-23T14:19:52.727+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-23T14:19:52.728+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Writing [[Card [cid=46, cardName=DEBIT, cardNumber=a0dc813b-913c-4b1e-b534-4c4086b42ea8, cvv=453, cardHolderN (truncated)...]
+2025-09-23T14:19:52.732+02:00 DEBUG 28596 --- [SplunkIntegration] [http-nio-9098-exec-6] o.s.w.s.DispatcherServlet                : Completed 200 OK
+2025-09-23T14:29:24.663+02:00  INFO 28596 --- [SplunkIntegration] [SpringApplicationShutdownHook] o.s.b.w.e.t.GracefulShutdown             : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-23T14:29:24.773+02:00  INFO 28596 --- [SplunkIntegration] [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown             : Graceful shutdown complete
